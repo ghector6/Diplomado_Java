@@ -79,7 +79,7 @@ tags: [diplomado, java, poo, plan-de-estudio, junit]
 
 - [x] Día 1 — Constructores y `this()`
 - [x] Día 2 — Encapsulamiento y `equals()`
-- [ ] Día 3 — Herencia y sobrescritura
+- [x] Día 3 — Herencia y sobrescritura
 - [ ] Día 4 — Polimorfismo y `final`
 - [ ] Día 5 — Abstractas e interfaces
 - [ ] Día 6 — Repaso integrador 1
