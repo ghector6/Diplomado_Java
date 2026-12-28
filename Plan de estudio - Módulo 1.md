@@ -81,7 +81,7 @@ tags: [diplomado, java, poo, plan-de-estudio, junit]
 - [x] Día 2 — Encapsulamiento y `equals()`
 - [x] Día 3 — Herencia y sobrescritura
 - [x] Día 4 — Polimorfismo y `final`
-- [ ] Día 5 — Abstractas e interfaces
+- [x] Día 5 — Abstractas e interfaces
 - [ ] Día 6 — Repaso integrador 1
 - [ ] Día 7 — Descanso
 - [ ] Día 8 — Excepciones I (+ JUnit opcional)
