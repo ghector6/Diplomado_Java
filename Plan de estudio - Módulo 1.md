@@ -83,8 +83,8 @@ tags: [diplomado, java, poo, plan-de-estudio, junit]
 - [x] Día 4 — Polimorfismo y `final`
 - [x] Día 5 — Abstractas e interfaces
 - [x] Día 6 — Repaso integrador 1
-- [ ] Día 7 — Descanso
-- [ ] Día 8 — Excepciones I (+ JUnit opcional)
+- [x] Día 7 — Descanso
+- [x] Día 8 — Excepciones I (+ JUnit opcional)
 - [ ] Día 9 — Excepciones II (+ JUnit opcional)
 - [ ] Día 10 — Enumeraciones (+ JUnit opcional)
 - [ ] Día 11 — Lambdas (+ JUnit opcional)
