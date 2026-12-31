@@ -85,7 +85,7 @@ tags: [diplomado, java, poo, plan-de-estudio, junit]
 - [x] Día 6 — Repaso integrador 1
 - [x] Día 7 — Descanso
 - [x] Día 8 — Excepciones I (+ JUnit opcional)
-- [ ] Día 9 — Excepciones II (+ JUnit opcional)
+- [x] Día 9 — Excepciones II (+ JUnit opcional)
 - [ ] Día 10 — Enumeraciones (+ JUnit opcional)
 - [ ] Día 11 — Lambdas (+ JUnit opcional)
 - [ ] Día 12 — `ArrayList` (+ JUnit opcional)
